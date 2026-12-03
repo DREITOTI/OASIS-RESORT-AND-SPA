@@ -1,0 +1,771 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Oasis Resort &amp; Spa Boracay — Escape to Your Own Little Oasis</title>
+    <meta
+      name="description"
+      content="A peaceful tropical retreat in Ilig-Iligan, Boracay, with comfortable rooms, warm Filipino hospitality, and Vacation With a Purpose."
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap">
+        <a class="logo" href="#top">
+          <img src="images/oasis-logo.png" alt="Oasis Resort &amp; Spa Boracay" />
+        </a>
+        <nav id="nav" aria-label="Main">
+          <ul>
+            <li><a href="#rooms">Rooms</a></li>
+            <li><a href="#experiences">Experiences</a></li>
+            <li><a href="#purpose">Our purpose</a></li>
+            <li><a href="#groups">Groups</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#location">Location</a></li>
+            <li><a class="contact-nav" href="#contact">Contact &amp; inquire</a></li>
+            <li class="mobile-nav-link"><a href="#policies">Policies</a></li>
+            <li class="mobile-nav-link"><a href="#book">Book your stay</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <a class="btn header-book" href="#book">Book your stay</a>
+          <button id="mb" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">☰</button>
+          <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+            <span id="themeIcon" aria-hidden="true">☾</span>
+            <span class="theme-label">Dark</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="hero" id="top">
+        <div class="wrap">
+          <p class="eye">A slower side of Boracay</p>
+          <h1>Escape to your own little oasis</h1>
+          <p>
+            A peaceful tropical retreat with comfortable rooms, warm Filipino
+            hospitality, and Vacation With a Purpose.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="#contact">Contact &amp; inquire</a>
+            <a class="btn line" href="#rooms">Explore Oasis</a>
+          </div>
+          <p class="hero-location"><span aria-hidden="true">⌖</span> Ilig-Iligan, Yapak — a short walk to Ilig-Iligan Beach.</p>
+        </div>
+      </div>
+
+      <div class="book" id="book">
+        <form class="bar" id="f">
+          <label>Check-in<input type="date" id="a" required /></label>
+          <label>Check-out<input type="date" id="d" required /></label>
+          <label
+            >Guests<select id="g">
+              <option>1</option>
+              <option selected>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5</option>
+            </select></label
+          >
+          <label
+            >Rate<select id="p">
+              <option value="0">Room only</option>
+              <option value="1">Room + breakfast + free shuttle</option>
+            </select></label
+          >
+          <button class="btn" type="submit">Check availability</button>
+        </form>
+        <div id="res" aria-live="polite"></div>
+      </div>
+
+      <section id="highlights" class="highlights-section" aria-labelledby="highlights-heading">
+        <div class="wrap highlights-panel">
+          <h2 class="sr-only" id="highlights-heading">A little more about Oasis</h2>
+          <div class="highlights-grid">
+            <article class="highlight-card">
+              <img src="images/resort-garden-walkway.jpg" alt="" loading="lazy" />
+              <div>
+                <h3>A peaceful location</h3>
+                <p>Garden surroundings, Ilig-Iligan Beach nearby, and Puka Beach a short drive away.</p>
+              </div>
+            </article>
+            <article class="highlight-card">
+              <img src="images/resort-exterior.jpg" alt="" loading="lazy" />
+              <div>
+                <h3>Warm hospitality</h3>
+                <p>Thoughtful Filipino hospitality and a relaxed base for exploring the island.</p>
+              </div>
+            </article>
+            <article class="highlight-card">
+              <img src="images/standard-room.jpg" alt="" loading="lazy" />
+              <div>
+                <h3>Comfort made simple</h3>
+                <p>Rooms from ₱1,500 per night, complimentary Wi-Fi, and an optional breakfast rate with shuttle.</p>
+              </div>
+            </article>
+          </div>
+          <p class="highlights-note"><a href="#purpose">Vacation with a purpose</a> — Learn how your stay supports local community programs.</p>
+          <div class="highlights-meta">
+            <span>Check-in <b id="ci">14:00</b></span>
+            <span>Check-out <b id="co">12:00</b></span>
+            <span>Complimentary Wi-Fi</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="rooms">
+        <div class="wrap">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Rest easy</p>
+              <h2>Accommodations</h2>
+            </div>
+            <p class="section-aside">Rates shown per night. Please confirm availability when booking.</p>
+          </div>
+          <p class="sub">
+            Comfortable rooms with natural touches and a peaceful atmosphere.
+            Choose the stay that fits your Boracay getaway.
+          </p>
+          <div class="grid">
+            <article class="card">
+              <div class="ph room-photo">
+                <img
+                  src="images/standard-room.jpg"
+                  alt="Oasis guest room with a queen bed and balcony doors"
+                  loading="lazy"
+                />
+              </div>
+              <div class="body">
+                <span class="tag">Bestseller</span>
+                <h3>Standard Room</h3>
+                <p class="mu">
+                  Up to 3 guests · 20 m² · balcony-style sliding doors
+                </p>
+                <div class="chips">
+                  <span class="chip">Air-con</span
+                  ><span class="chip">Flat-screen TV</span
+                  ><span class="chip">Cable TV</span
+                  ><span class="chip">Mini-fridge</span
+                  ><span class="chip">Fan</span>
+                </div>
+                <p class="price" style="margin-top: auto">
+                  ₱1,500 <small>/ night from</small>
+                </p>
+                <a class="btn alt" href="#book">Check dates</a>
+              </div>
+            </article>
+            <article class="card">
+              <div class="ph b room-photo">
+                <img
+                  src="images/standard-room.jpg"
+                  alt="Example of a guest room at Oasis Resort &amp; Spa"
+                  loading="lazy"
+                />
+              </div>
+              <div class="body">
+                <h3>Deluxe Room</h3>
+                <p class="mu">
+                  Up to 5 guests · 25 m² · room for the whole family
+                </p>
+                <div class="chips">
+                  <span class="chip">Air-con</span
+                  ><span class="chip">Flat-screen TV</span
+                  ><span class="chip">Cable TV</span
+                  ><span class="chip">Mini-fridge</span
+                  ><span class="chip">Private bathroom</span>
+                </div>
+                <p class="price" style="margin-top: auto">
+                  ₱2,500 <small>/ night from</small>
+                </p>
+                <a class="btn alt" href="#book">Check dates</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="offers" class="alt-bg">
+        <div class="wrap">
+          <h2>Special offers</h2>
+          <p class="sub">
+            Book directly on our website for the best available rate.
+          </p>
+          <div class="grid">
+            <article class="card">
+              <div class="body">
+                <span class="tag">Best deal</span>
+                <h3>Room with breakfast + free shuttle</h3>
+                <p class="mu">
+                  Our best available rate with daily breakfast, plus a free
+                  shuttle between the resort and D’Mall Boracay Station 2.
+                </p>
+                <a
+                  class="btn alt"
+                  href="#book"
+                  style="margin-top: auto; width: max-content"
+                  >Book this rate</a
+                >
+              </div>
+            </article>
+            <article class="card">
+              <div class="body">
+                <h3>Seasons Smart Rate</h3>
+                <p class="mu">
+                  A comfortable stay with daily breakfast included — the perfect
+                  way to start your morning.
+                </p>
+                <a
+                  class="btn alt"
+                  href="#book"
+                  style="margin-top: auto; width: max-content"
+                  >Book this rate</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="services">
+        <div class="wrap">
+          <h2>Services &amp; facilities</h2>
+          <p class="sub">
+            Everything you need for a relaxed stay, all on site.
+          </p>
+          <div
+            class="grid"
+            style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr))"
+          >
+            <div class="fac">
+              <b>💆</b>
+              <div>
+                <h3>Spa &amp; massage</h3>
+                <p>Calming treatments in our massage room.</p>
+              </div>
+            </div>
+            <div class="fac">
+              <b>🍳</b>
+              <div>
+                <h3>Café &amp; breakfast</h3>
+                <p>Daily breakfast with selected rates.</p>
+              </div>
+            </div>
+            <div class="fac">
+              <b>🌿</b>
+              <div>
+                <h3>Garden</h3>
+                <p>A tropical garden to slow down in.</p>
+              </div>
+            </div>
+            <div class="fac">
+              <b>📚</b>
+              <div>
+                <h3>Library</h3>
+                <p>Books and maps for lazy afternoons.</p>
+              </div>
+            </div>
+            <div class="fac">
+              <b>🥨</b>
+              <div>
+                <h3>Honesty store</h3>
+                <p>Snacks and essentials, pay as you take.</p>
+              </div>
+            </div>
+            <div class="fac">
+              <b>🪑</b>
+              <div>
+                <h3>Function room</h3>
+                <p>Space for small events and gatherings.</p>
+              </div>
+            </div>
+          </div>
+          <div class="grid" style="margin-top: 32px">
+            <div class="card">
+              <div class="body">
+                <h3>Free shuttle schedule</h3>
+                <p class="mu">
+                  Resort ⇄ D’Mall Station 2, in front of Budget Mart. Let us
+                  know your arrival or departure details in advance.
+                </p>
+                <div class="tw">
+                  <table>
+                    <tr>
+                      <th>From</th>
+                      <th>Pick-ups</th>
+                    </tr>
+                    <tr>
+                      <td>Oasis Resort &amp; Spa</td>
+                      <td>10:00 · 17:00 · 22:00</td>
+                    </tr>
+                    <tr>
+                      <td>D’Mall Station 2</td>
+                      <td>10:20 · 17:20 · 22:20</td>
+                    </tr>
+                  </table>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="body">
+                <h3>
+                  Shuttle charter
+                  <span class="mu" style="font-size: 14px; font-family: Inter"
+                    >(outside the schedule)</span
+                  >
+                </h3>
+                <div class="tw">
+                  <table>
+                    <tr>
+                      <td>D’Mall</td>
+                      <td>₱400</td>
+                    </tr>
+                    <tr>
+                      <td>The Port (1–4 pax)</td>
+                      <td>₱500</td>
+                    </tr>
+                    <tr>
+                      <td>The Port (5+ pax)</td>
+                      <td>₱600</td>
+                    </tr>
+                    <tr>
+                      <td>Belmont</td>
+                      <td>₱300</td>
+                    </tr>
+                    <tr>
+                      <td>City Mall</td>
+                      <td>₱250</td>
+                    </tr>
+                    <tr>
+                      <td>Puka Beach</td>
+                      <td>₱200</td>
+                    </tr>
+                    <tr>
+                      <td>Main Road</td>
+                      <td>₱100</td>
+                    </tr>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experiences" class="alt-bg">
+        <div class="wrap">
+          <div class="section-heading experience-heading">
+            <div>
+              <p class="eyebrow">Around Oasis</p>
+              <h2>A little space to slow down</h2>
+            </div>
+            <p class="section-aside">Quiet corners and comfortable spaces for your island stay.</p>
+          </div>
+          <div class="experience-grid">
+            <article class="card experience-card">
+              <div class="experience-photo">
+                <img
+                  src="images/resort-garden.jpg"
+                  alt="Flowering tropical garden at Oasis Resort &amp; Spa"
+                  loading="lazy"
+                />
+              </div>
+              <div class="body">
+                <span class="experience-label">Tropical greenery</span>
+                <h3>Take the garden path</h3>
+                <p class="mu">Enjoy a quiet moment among the resort’s tropical plants and flowers.</p>
+              </div>
+            </article>
+            <article class="card experience-card">
+              <div class="experience-photo">
+                <img
+                  src="images/resort-exterior.jpg"
+                  alt="Oasis Resort &amp; Spa exterior surrounded by tropical plants"
+                  loading="lazy"
+                />
+              </div>
+              <div class="body">
+                <span class="experience-label">Your island base</span>
+                <h3>Feel at home at Oasis</h3>
+                <p class="mu">Settle into a relaxed stay in Ilig-Iligan, Yapak, away from the busiest parts of the island.</p>
+              </div>
+            </article>
+            <article class="card experience-card">
+              <div class="experience-photo">
+                <img
+                  src="images/standard-room.jpg"
+                  alt="Comfortable guest room at Oasis Resort &amp; Spa"
+                  loading="lazy"
+                />
+              </div>
+              <div class="body">
+                <span class="experience-label">A comfortable stay</span>
+                <h3>Rest after a day out</h3>
+                <p class="mu">Come back to a comfortable room and unwind at your own pace.</p>
+              </div>
+            </article>
+          </div>
+          <a class="experience-link" href="#location">See where we are <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section id="purpose">
+        <div class="wrap purpose-layout">
+          <div>
+            <p class="eyebrow">Stay with meaning</p>
+            <h2>Vacation with a purpose</h2>
+            <p class="sub">
+              Oasis Resort &amp; Spa partners with Strong Roots Ministry, supporting local community programs in Boracay.
+              A portion of resort earnings helps fund essential assistance for families.
+            </p>
+            <a class="btn alt" href="#contact">Learn more or get in touch</a>
+          </div>
+          <aside class="purpose-card">
+            <h3>How your stay helps</h3>
+            <ul>
+              <li><span aria-hidden="true">♡</span> Educational assistance for children</li>
+              <li><span aria-hidden="true">＋</span> Emergency medical support</li>
+              <li><span aria-hidden="true">⌂</span> Food and family assistance</li>
+              <li><span aria-hidden="true">✦</span> Spiritual care and community development</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section id="groups" class="alt-bg">
+        <div class="wrap group-layout">
+          <article class="card group-info">
+            <div class="body">
+              <p class="eyebrow">Gather, rest, reconnect</p>
+              <h2>Groups &amp; retreats</h2>
+              <p class="mu">
+                Tailored stays for churches, ministry teams, families, and
+                small retreats. Contact us to discuss accommodation, schedules,
+                and the arrangements your group needs.
+              </p>
+              <ul class="group-benefits">
+                <li>Flexible room arrangements for your group</li>
+                <li>Local coordination and program planning</li>
+                <li>Ask us about long-stay and mission-team rates</li>
+              </ul>
+              <a class="btn alt" href="#groupInquiry">Make a group inquiry</a>
+            </div>
+          </article>
+          <article class="card group-form-card">
+            <div class="body">
+              <h3>Request a group booking</h3>
+              <form id="groupInquiry" class="group-inquiry">
+                <label>
+                  <span class="sr-only">Contact name</span>
+                  <input name="name" autocomplete="name" placeholder="Contact name" required />
+                </label>
+                <label>
+                  <span class="sr-only">Email address</span>
+                  <input name="email" type="email" autocomplete="email" placeholder="Email address" required />
+                </label>
+                <label>
+                  <span class="sr-only">Phone or WhatsApp</span>
+                  <input name="phone" type="tel" autocomplete="tel" placeholder="Phone / WhatsApp" required />
+                </label>
+                <label>
+                  <span class="sr-only">Approximate group size</span>
+                  <select name="groupSize" required>
+                    <option value="">Group size (approx.)</option>
+                    <option>Under 10</option>
+                    <option>10–25</option>
+                    <option>26–50</option>
+                    <option>50+</option>
+                  </select>
+                </label>
+                <label class="group-notes">
+                  <span class="sr-only">Program or accommodation needs</span>
+                  <textarea name="notes" rows="3" placeholder="Tell us about your dates, accommodation, or program needs"></textarea>
+                </label>
+                <div class="group-form-actions">
+                  <button class="btn alt" type="submit">Send inquiry</button>
+                  <button class="btn-outline" id="groupWhatsApp" type="button">Chat on WhatsApp</button>
+                </div>
+                <p class="inquiry-status" id="groupInquiryStatus" role="status" aria-live="polite"></p>
+              </form>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="gallery" class="alt-bg">
+        <div class="wrap">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">A glimpse of island life</p>
+              <h2>Gallery</h2>
+            </div>
+            <div class="gallery-filters" role="group" aria-label="Filter gallery">
+              <button type="button" class="gallery-filter is-active" data-filter="all" aria-pressed="true">All</button>
+              <button type="button" class="gallery-filter" data-filter="rooms" aria-pressed="false">Rooms</button>
+              <button type="button" class="gallery-filter" data-filter="gardens" aria-pressed="false">Gardens</button>
+              <button type="button" class="gallery-filter" data-filter="resort" aria-pressed="false">Resort</button>
+            </div>
+          </div>
+          <p class="sub">A few favorite places around the resort. Select a photo to view it larger.</p>
+          <div class="gal" id="gal">
+            <figure data-category="gardens">
+              <img src="images/resort-garden-walkway.jpg" alt="Garden walkway beside the resort buildings" loading="lazy" />
+              <figcaption>Resort garden walkway</figcaption>
+            </figure>
+            <figure data-category="rooms">
+              <img src="images/standard-room.jpg" alt="Guest room with queen bed and balcony doors" loading="lazy" />
+              <figcaption>Guest room</figcaption>
+            </figure>
+            <figure data-category="gardens">
+              <img src="images/resort-garden.jpg" alt="Tropical flowering garden at the resort" loading="lazy" />
+              <figcaption>Tropical garden</figcaption>
+            </figure>
+            <figure data-category="resort">
+              <img src="images/resort-exterior.jpg" alt="Exterior of Oasis Resort &amp; Spa" loading="lazy" />
+              <figcaption>Resort exterior</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+        <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close photo viewer">×</button>
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev" type="button" aria-label="Previous photo">‹</button>
+        <figure class="lightbox-content">
+          <img id="lightboxImage" src="" alt="" />
+          <figcaption id="lightboxCaption"></figcaption>
+        </figure>
+        <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="Next photo">›</button>
+      </div>
+
+      <section id="policies">
+        <div class="wrap" style="max-width: 820px">
+          <h2>Good to know</h2>
+          <p class="sub">
+            Policies are subject to change without prior notice. We hope you
+            have a delightful stay!
+          </p>
+          <details open>
+            <summary>Check-in &amp; check-out</summary>
+            <p>
+              Check-in from <span class="ci2">14:00</span>, check-out by
+              <span class="co2">12:00</span>. Early check-in and late check-out
+              depend on availability and may incur additional charges.
+            </p>
+          </details>
+          <details>
+            <summary>Cancellation &amp; prepayment</summary>
+            <p>
+              Cancellation and prepayment policies vary by accommodation type.
+              Please check the conditions of the room you select before booking.
+            </p>
+          </details>
+          <details>
+            <summary>Smoking</summary>
+            <p>
+              Oasis Resort &amp; Spa is a smoke-free property. There is a
+              designated smoking area.
+            </p>
+          </details>
+          <details>
+            <summary>Guest behavior</summary>
+            <p>
+              Please keep a quiet, peaceful environment for all guests.
+              Disruptive or inappropriate behavior may result in eviction
+              without a refund.
+            </p>
+          </details>
+          <details>
+            <summary>Damages &amp; losses</summary>
+            <p>
+              Guests are responsible for damages or losses to hotel property
+              during their stay; charges will be billed to the guest.
+            </p>
+          </details>
+          <details>
+            <summary>Privacy &amp; feedback</summary>
+            <p>
+              We handle personal data in accordance with relevant data
+              protection laws. If anything isn’t right during your stay, tell
+              our staff and we’ll address it promptly.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section id="location" class="location-section">
+        <div class="wrap location-layout">
+          <div class="location-copy">
+            <h2>Location &amp; Directions</h2>
+            <p class="sub">
+              Oasis Resort &amp; Spa is in Ilig-Iligan, Yapak — approximately a
+              4-minute walk from Ilig-Iligan Beach, 4 minutes by car from Puka
+              Beach, and 7 minutes by car from Keyhole and CityMall.
+            </p>
+            <div class="location-facts">
+              <div><strong>4 min</strong><span>Walk to Ilig-Iligan</span></div>
+              <div><strong>4 min</strong><span>Drive to Puka Beach</span></div>
+              <div><strong>7 min</strong><span>Drive to Keyhole / CityMall</span></div>
+            </div>
+            <div class="location-actions">
+              <a
+                class="btn alt"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Oasis+Resort+and+Spa%2C+Bat+Cave+Road%2C+Ilig-Iligan%2C+Yapak%2C+Boracay"
+                target="_blank"
+                rel="noopener"
+                >Get Directions</a
+              >
+              <a class="btn-outline" href="#contact">Contact for transfers</a>
+            </div>
+          </div>
+          <div class="map-panel">
+            <iframe
+              class="map"
+              title="Google Map showing Oasis Resort and Spa on Bat Cave Road in Ilig-Iligan, Boracay"
+              src="https://maps.google.com/maps?q=Oasis+Resort+and+Spa%2C+Bat+Cave+Road%2C+Ilig-Iligan%2C+Yapak%2C+Boracay&amp;z=16&amp;output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="alt-bg">
+        <div class="wrap">
+          <p class="eyebrow">Plan your stay</p>
+          <h2>Contact &amp; Booking</h2>
+          <p class="sub">Questions about rooms, dates, or group stays? Send us an inquiry or reach out directly. We’ll be happy to help.</p>
+          <div class="contact">
+            <article class="card contact-card">
+              <div class="body">
+                <h3>Contact details</h3>
+                <p class="contact-address">
+                  Oasis Resort &amp; Spa<br />
+                  Ilig-Iligan, Yapak, Boracay Island,<br />
+                  Malay, Aklan, Philippines
+                </p>
+                <p class="contact-detail">
+                  <b>Email:</b>
+                  <a data-email href="mailto:oasisresortboracay@gmail.com">oasisresortboracay@gmail.com</a>
+                </p>
+                <p class="contact-detail">
+                  <b>Phone / WhatsApp:</b>
+                  <a data-phone href="tel:+639696351490">+63 969 635 1490</a>
+                </p>
+                <p class="contact-detail">
+                  <b>Website:</b>
+                  <a href="https://oasisresortboracay.com" target="_blank" rel="noopener">oasisresortboracay.com</a>
+                </p>
+                <div class="contact-actions">
+                  <a
+                    class="btn alt"
+                    href="https://wa.me/639696351490"
+                    data-whatsapp
+                    target="_blank"
+                    rel="noopener"
+                    >WhatsApp</a
+                  >
+                  <a class="btn-outline" href="#book">Book your stay</a>
+                </div>
+                <p class="contact-note">
+                  For urgent booking assistance, WhatsApp is the fastest way
+                  to reach us.
+                </p>
+              </div>
+            </article>
+            <article class="card inquiry-card">
+              <div class="body">
+                <h3>Quick inquiry</h3>
+                <form id="inquiryForm" class="inquiry-form">
+                  <label>
+                    <span class="sr-only">Full name</span>
+                    <input name="name" autocomplete="name" placeholder="Full name" required />
+                  </label>
+                  <label>
+                    <span class="sr-only">Email</span>
+                    <input name="email" type="email" autocomplete="email" placeholder="Email" required />
+                  </label>
+                  <label>
+                    <span class="sr-only">Phone or WhatsApp</span>
+                    <input name="phone" type="tel" autocomplete="tel" placeholder="Phone / WhatsApp" />
+                  </label>
+                  <label>
+                    <span class="sr-only">Interested room</span>
+                    <select name="room">
+                      <option value="">Interested room</option>
+                      <option>Standard Room</option>
+                      <option>Deluxe Room</option>
+                      <option>Group booking</option>
+                      <option>Not sure yet</option>
+                    </select>
+                  </label>
+                  <label class="inquiry-message">
+                    <span class="sr-only">Message or arrival dates</span>
+                    <textarea name="message" rows="4" placeholder="Message or arrival dates (optional)"></textarea>
+                  </label>
+                  <div class="inquiry-actions">
+                    <button class="btn alt" type="submit">Send inquiry</button>
+                    <button class="btn-outline" id="inquiryWhatsApp" type="button">Chat on WhatsApp</button>
+                  </div>
+                  <p class="inquiry-status" id="inquiryStatus" role="status" aria-live="polite"></p>
+                </form>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="footer-main">
+          <div class="footer-brand">
+            <a class="logo" href="#top"><img src="images/oasis-logo.png" alt="Oasis Resort &amp; Spa Boracay" /></a>
+            <p>Ilig-Iligan, Yapak · Boracay Island</p>
+            <a data-email href="mailto:oasisresortboracay@gmail.com">oasisresortboracay@gmail.com</a>
+          </div>
+          <nav class="footer-links" aria-label="Footer">
+            <div>
+              <h2>Sitemap</h2>
+              <a href="#rooms">Rooms</a>
+              <a href="#experiences">Experiences</a>
+              <a href="#gallery">Gallery</a>
+              <a href="#groups">Groups</a>
+            </div>
+            <div>
+              <h2>Information</h2>
+              <a href="#policies">Privacy &amp; Cookies</a>
+              <a href="#policies">Terms</a>
+              <a href="#contact">Contact &amp; directions</a>
+            </div>
+          </nav>
+        </div>
+        <div class="footer-bottom">
+          <span>© <span id="year"></span> Oasis Resort &amp; Spa — All rights reserved.</span>
+          <span>Designed to connect guests with a meaningful island stay.</span>
+          <a data-email href="mailto:oasisresortboracay@gmail.com">Contact us</a>
+        </div>
+      </div>
+    </footer>
+    <div class="sticky">
+      <a class="btn alt" href="tel:+639696351490">Call</a
+      ><a class="btn" href="#book">Book now</a>
+    </div>
+
+    <script src="site-config.js"></script>
+    <script src="script.js"></script>
+
+  </body>
+</html>
