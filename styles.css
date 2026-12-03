@@ -228,7 +228,7 @@
             rgba(14, 124, 134, 0.56) 58%,
             rgba(242, 179, 102, 0.32) 100%
           ),
-          url("images/resort-garden-walkway.jpg");
+          url("images/ILIGILIGAN.jpg");
         background-position: center;
         background-size: cover;
         color: #fff;
@@ -1190,7 +1190,7 @@
         align-items: center;
         background-image:
           linear-gradient(90deg, rgba(7, 42, 29, 0.78), rgba(7, 42, 29, 0.38) 58%, rgba(7, 42, 29, 0.08)),
-          url("images/resort-garden-walkway.jpg");
+          url("images/ILIGILIGAN.jpg");
         background-position: center 54%;
       }
       .hero::after {
@@ -1883,13 +1883,13 @@
         padding: 9px 13px;
         border-radius: 8px;
         background: var(--pr);
-        color: var(--pt);
+        color: white;
         font-weight: 700;
       }
-      nav a.contact-nav:hover {
-        background: color-mix(in srgb, var(--pr) 86%, var(--tx));
-        color: var(--pt);
-      }
+      /* nav a.contact-nav:hover {
+        background: rgb(111, 139, 66);
+        /* color: var(--soft); */
+      
       #contact > .wrap > .eyebrow {
         margin-bottom: 5px;
       }
